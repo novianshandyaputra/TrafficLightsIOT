@@ -1,31 +1,27 @@
 <div align="center">
 
+<img src="lampu.svg" alt="Animasi lampu lalu lintas" width="110">
+
 # 🚦 TrafficLightsIOT
 
-### *Merah berhenti. Kuning bersiap. Hijau... deploy!* 🚀
+**Merah berhenti. Kuning bersiap. Hijau, deploy!**
 
-![Platform](https://img.shields.io/badge/Platform-ESP32-red?style=for-the-badge)
-![Bahasa](https://img.shields.io/badge/Bahasa-C%2B%2B%20%2F%20Arduino-yellow?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Jalan%20Terus-brightgreen?style=for-the-badge)
+![ESP32](https://img.shields.io/badge/Board-ESP32-red?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge)
+![IoT](https://img.shields.io/badge/Kontrol-Wi--Fi-brightgreen?style=for-the-badge)
 
 </div>
 
-```
-        ┌───────┐
-        │  🔴   │   STOP    → Tunggu dulu, sabar.
-        │  🟡   │   SIAGA   → Siap-siap!
-        │  🟢   │   JALAN   → Gas!
-        └───┬───┘
-            │        📡 ~ ~ ~ terhubung ke internet
-         ═══╧═══
-```
+## 📖 Tentang
+Lampu lalu lintas berbasis ESP32 yang bisa dipantau dan diatur dari ponsel. ESP32 memancarkan Wi-Fi sendiri, jadi tidak perlu router atau internet.
 
-## 🛣️ Tentang Proyek
+## ✨ Fitur
+- 🔁 Siklus otomatis: merah 5 detik, hijau 5 detik, kuning 2 detik
+- 🌙 Mode malam: lampu kuning berkedip
+- 📱 Halaman web untuk melihat status dan mengganti mode
+- ⚡ Tanpa `delay()`, sehingga web tetap responsif
 
-**TrafficLightsIOT** adalah simulasi lampu lalu lintas berbasis Internet of Things. Proyek kecil ini menjadi "persimpangan" antara elektronika, pemrograman, dan jaringan.
-
-## 🔄 Alur Lampu
-
+## 🔄 Alur
 ```mermaid
 stateDiagram-v2
     direction LR
@@ -35,16 +31,8 @@ stateDiagram-v2
     Kuning --> Merah: 2 detik
 ```
 
-## 🧰 Perlengkapan
-
-| Komponen | Jumlah |
-|---|---|
-| ESP32 DevKit | 1 |
-| LED merah, kuning, hijau | 1 per warna |
-| Resistor 220 Ω | 3 |
-| Breadboard dan kabel jumper | secukupnya |
-
-## 🔌 Rangkaian
+## 🧰 Komponen dan Rangkaian
+ESP32 DevKit, 3 LED, 3 resistor 220 Ω, breadboard, kabel jumper.
 
 | LED | Pin ESP32 |
 |---|---|
@@ -52,35 +40,27 @@ stateDiagram-v2
 | 🟡 Kuning | GPIO 26 |
 | 🟢 Hijau | GPIO 27 |
 
-Setiap LED: `GPIO → resistor 220 Ω → kaki panjang LED`, lalu kaki pendek ke `GND`.
+Setiap LED: `GPIO → resistor → kaki panjang LED`, kaki pendek ke `GND`.
 
 ## 🚀 Cara Menjalankan
+1. Unduh repositori ini dan simpan dalam folder bernama `TrafficLightsIOT`.
+2. Buka `TrafficLightsIOT.ino` di Arduino IDE.
+3. Pasang paket board **esp32**, pilih board dan port.
+4. Ganti `SANDI` di kode, lalu **Upload**.
+5. Sambungkan ponsel ke Wi-Fi `TrafficLightsIOT`, buka `http://192.168.4.1`.
 
-1. **Clone** repositori ini.
-   ```bash
-   git clone https://github.com/USERNAME/TrafficLightsIOT.git
-   ```
-2. **Buka** file program di Arduino IDE.
-3. **Pasang** paket board ESP32, lalu pilih board yang sesuai.
-4. **Atur** nama dan kata sandi Wi-Fi di kode (jangan ikut di-commit!).
-5. **Upload**, lalu nikmati lampunya. 🎉
+## 📁 Struktur
+```
+TrafficLightsIOT/
+├── TrafficLightsIOT.ino
+├── lampu.svg
+└── README.md
+```
 
-## 🗺️ Rencana Perjalanan
-
-- [ ] 🔁 Siklus lampu otomatis
-- [ ] 📱 Kontrol lewat web atau ponsel
-- [ ] 🚶 Tombol penyeberang jalan
-- [ ] 🌙 Mode malam (kuning berkedip)
-- [ ] 📊 Pemantauan status secara real-time
-
-## 🤝 Kontribusi
-
-Punya ide? Silakan *fork*, buat *branch*, lalu kirim *pull request*. Di jalan ini semua boleh menyalip dengan ide bagus. 😄
+## 👨‍💻 Pembuat
+| Nama | Peran | GitHub |
+|---|---|---|
+| *Nama Anda* | *Peran* | *@username* |
 
 ---
-
-<div align="center">
-
-**⭐ Kalau proyek ini memberimu lampu hijau, jangan lupa kasih bintang! ⭐**
-
-</div>
+<div align="center">⭐ Beri bintang kalau proyek ini memberimu lampu hijau! ⭐</div>
