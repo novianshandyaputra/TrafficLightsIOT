@@ -4,13 +4,23 @@
 
 # 🚦 TrafficLightsIOT
 
-**Merah berhenti. Kuning bersiap. Hijau, deploy!**
+### *Merah berhenti. Kuning bersiap. Hijau... deploy!* 🚀
 
 ![ESP32](https://img.shields.io/badge/Board-ESP32-red?style=for-the-badge)
 ![Arduino](https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge)
 ![IoT](https://img.shields.io/badge/Kontrol-Wi--Fi-brightgreen?style=for-the-badge)
 
 </div>
+
+```
+        ┌───────┐
+        │  🔴   │   STOP    → Tunggu dulu, sabar.
+        │  🟡   │   SIAGA   → Siap-siap!
+        │  🟢   │   JALAN   → Gas!
+        └───┬───┘
+            │        📡 ~ ~ ~ terhubung lewat Wi-Fi
+         ═══╧═══
+```
 
 ## 📖 Tentang
 Lampu lalu lintas berbasis ESP32 yang bisa dipantau dan diatur dari ponsel. ESP32 memancarkan Wi-Fi sendiri, jadi tidak perlu router atau internet.
@@ -57,10 +67,23 @@ TrafficLightsIOT/
 └── README.md
 ```
 
+## 🗺️ Rencana Perjalanan
+
+- [x] 🔁 Siklus lampu otomatis
+- [x] 📱 Kontrol lewat web atau ponsel
+- [ ] 🚶 Tombol penyeberang jalan
+- [x] 🌙 Mode malam (kuning berkedip)
+- [x] 📊 Pemantauan status lewat halaman web
+
+## 🤝 Kontribusi
+
+Punya ide? Silakan *fork*, buat *branch*, lalu kirim *pull request*. Di jalan ini semua boleh menyalip dengan ide bagus. 😄
+
 ## 👨‍💻 Pembuat
-| Nama | Peran | GitHub |
+| Nama | GitHub |
 |---|---|---|
-| *Nama Anda* | *Peran* | *@username* |
+| Novian Shandya Putra | novianshandyaputra |
+| Rio Aditya Ramadhani | riodhani123-prog |
 
 ---
 <div align="center">⭐ Beri bintang kalau proyek ini memberimu lampu hijau! ⭐</div>
